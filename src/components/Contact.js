@@ -121,15 +121,26 @@ const Contact = () => {
                 <span className="contact-icon">📍</span>
                 <div>
                   <h3>Visit Us</h3>
-                  <p>123 Design Street, Creative District<br />New York, NY 10001</p>
+                  <p>
+                    <a
+                      href="https://maps.app.goo.gl/UQPNxpwPaJ8zc3iQ6?g_st=awb"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Shiv Kripa Complex, In Front of Shiv Sai Temple<br />Gali No 5, Rajendra Nagar, Satna (M.P.)
+                    </a>
+                  </p>
                 </div>
               </div>
               
               <div className="contact-item">
                 <span className="contact-icon">📞</span>
                 <div>
-                  <h3>Call Us</h3>
-                  <p>+1 (555) 123-4567</p>
+                  <h3>Call / WhatsApp Us</h3>
+                  <p>
+                    Shashank Shrivastava: <a href="tel:+918224891774">+91 82248 91774</a><br />
+                    Vishal Shrivastava: <a href="tel:+917000876909">+91 70008 76909</a>
+                  </p>
                 </div>
               </div>
               
@@ -137,7 +148,7 @@ const Contact = () => {
                 <span className="contact-icon">✉️</span>
                 <div>
                   <h3>Email Us</h3>
-                  <p>info@elegantdesigner.com</p>
+                  <p><a href="mailto:elegantdesigner990@gmail.com">elegantdesigner990@gmail.com</a></p>
                 </div>
               </div>
               
@@ -145,7 +156,7 @@ const Contact = () => {
                 <span className="contact-icon">🕒</span>
                 <div>
                   <h3>Business Hours</h3>
-                  <p>Monday - Friday: 9am - 6pm<br />Saturday: 10am - 4pm<br />Sunday: Closed</p>
+                  <p>Monday - Saturday: 9:00 AM - 9:00 PM<br />Sunday: Off</p>
                 </div>
               </div>
             </div>
@@ -237,12 +248,26 @@ const Contact = () => {
         >
           <h2>Find Us</h2>
           <div className="map">
-            {/* In a real implementation, this would be a Google Maps embed */}
-            <img 
-              src="https://i.imgur.com/l8XgH0F.png" 
-              alt="Map location" 
-              className="map-placeholder" 
-            />
+            <iframe
+              title="Elegant Designer Location"
+              src="https://maps.google.com/maps?q=Elegant+designer,+Rajendra+Nagar,+Satna,+Madhya+Pradesh&ll=24.5731932,80.8228403&z=17&output=embed"
+              width="100%"
+              height="400"
+              style={{ border: 0, borderRadius: '10px' }}
+              allowFullScreen=""
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <div style={{ marginTop: '1rem', textAlign: 'center' }}>
+              <a
+                href="https://www.google.com/maps/place/Elegant+designer/@24.5731932,80.820918,17z/data=!3m1!4b1!4m6!3m5!1s0x39847f87f565fd6d:0xbed6ac4b437dd504!8m2!3d24.5731932!4d80.8228403!16s%2Fg%2F11y7nz005_?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-primary"
+              >
+                Open in Google Maps
+              </a>
+            </div>
           </div>
         </motion.div>
       </div>

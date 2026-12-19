@@ -5,6 +5,7 @@ import { AnimatePresence } from 'framer-motion';
 // Components
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import SocialFloat from './components/SocialFloat';
 import Home from './components/Home';
 import Services from './components/Services';
 import Portfolio from './components/Portfolio';
@@ -29,6 +30,7 @@ function App() {
           </Routes>
         </AnimatePresence>
         <Footer />
+        <SocialFloat />
       </div>
     </Router>
   );

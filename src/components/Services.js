@@ -59,7 +59,7 @@ const Services = () => {
       id: 3,
       title: "3D Visualization",
       description: "See your design come to life before implementation with our 3D visualization services. These photorealistic renderings help you visualize your space and make confident design decisions before any construction begins.",
-      image: "https://images.unsplash.com/photo-1545043540-9321c7c25d8e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1800&q=80"
+      image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=80"
     },
     {
       id: 4,

@@ -52,8 +52,8 @@ const About = () => {
         >
           <div className="about-content">
             <h2>Our Story</h2>
-            <p>Elegant Designer was founded in 2010 with a simple mission: to transform spaces into beautiful, functional environments that enhance the lives of our clients. What began as a small design studio has grown into a full-service interior design firm with a reputation for excellence.</p>
-            <p>Our team of skilled designers brings together diverse backgrounds, perspectives, and expertise to create unique designs tailored to each client's specific needs and preferences.</p>
+            <p>Our team has over 3 years of experience in the construction and interior design industry. We are licensed and insured, and we have a proven track record of success. Founded in 2024 by Shashank Shrivastava and Vishal Shrivastava, Elegant Designer has established itself as a premier interior design firm known for creating sophisticated, functional, and personalized spaces. Our team of passionate designers combines creativity with technical expertise to deliver exceptional results for every client.</p>
+            <p>We believe that great design should be accessible to everyone and that your space should tell your unique story. Whether we're designing a cozy family home or a dynamic corporate office, we approach each project with the same level of dedication and attention to detail.</p>
           </div>
           <div className="about-image">
             <img src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1800&q=80" alt="Our studio" />
@@ -115,64 +115,6 @@ const About = () => {
           </div>
         </motion.div>
 
-        <motion.div 
-          className="team-section"
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.7 }}
-        >
-          <h2>Our Team</h2>
-          <div className="team-grid">
-            <motion.div 
-              className="team-member"
-              initial={{ scale: 0.9, opacity: 0 }}
-              whileInView={{ scale: 1, opacity: 1 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.1, duration: 0.5 }}
-              whileHover={{ y: -10, transition: { duration: 0.3 } }}
-            >
-              <div className="member-image">
-                <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1800&q=80" alt="Sarah Johnson" />
-              </div>
-              <h3>Sarah Johnson</h3>
-              <p className="member-title">Founder & Principal Designer</p>
-              <p>With over 20 years of experience, Sarah leads the team with her vision and expertise in luxury interiors.</p>
-            </motion.div>
-            
-            <motion.div 
-              className="team-member"
-              initial={{ scale: 0.9, opacity: 0 }}
-              whileInView={{ scale: 1, opacity: 1 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2, duration: 0.5 }}
-              whileHover={{ y: -10, transition: { duration: 0.3 } }}
-            >
-              <div className="member-image">
-                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1800&q=80" alt="David Chen" />
-              </div>
-              <h3>David Chen</h3>
-              <p className="member-title">Commercial Design Director</p>
-              <p>David specializes in creating innovative commercial spaces that balance aesthetics and functionality.</p>
-            </motion.div>
-            
-            <motion.div 
-              className="team-member"
-              initial={{ scale: 0.9, opacity: 0 }}
-              whileInView={{ scale: 1, opacity: 1 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.3, duration: 0.5 }}
-              whileHover={{ y: -10, transition: { duration: 0.3 } }}
-            >
-              <div className="member-image">
-                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1800&q=80" alt="Emily Rodriguez" />
-              </div>
-              <h3>Emily Rodriguez</h3>
-              <p className="member-title">Interior Stylist</p>
-              <p>Emily has an eye for details and excels at adding the finishing touches that make spaces truly special.</p>
-            </motion.div>
-          </div>
-        </motion.div>
       </div>
     </motion.div>
   );
